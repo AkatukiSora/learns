@@ -1,0 +1,5 @@
+package ditest
+
+func main() {
+
+}
